@@ -17,7 +17,14 @@ Bas Schouten werkt aan Speedometer 3, een benchmark waarmee je kunt zien hoe sne
 Een grote reden daarvoor is ook dat heel veel mensen het internet gebruiken. Dit is op zich geen groot probleem, maar het probleem is dat mensen nog oude telefoons gebruiken om het web te browsen. Telefoons zijn de meest gebruikte devices als het gaat om browsen op het internet. Ze zijn makkelijk te gebruiken: je hebt ze in je handen, typt wat dingen in en je surft. Je hoeft niet achter een laptop, computer of een grote tablet te gaan zitten. Omdat zoveel mensen een telefoon gebruiken, heeft Bas Schouten met deze bedrijven in samenwerking geprobeerd een oplossing te creëren. Nu is Speedometer versie 4 in de werking, waarmee je de site kunt analyseren en sneller kunt maken.
 
 
-Maar wat zijn oplossingen hiervoor minder divs werdt verteld door de spreker **Ryan Townsend** of minder javascript te gebruiken hij gaf aan dat Javascript zwaar is voor websites en dat er soms onnodig veel javascript gebruikt wordt dat de laad tijd van een website lang kan maken. Er was een website met 50.000 regel code dat uiteindelijk rond de 600 werd door de code aan te passen en meer html en css te gebruiken en na het testen maakte het de website ook veel sneller en maakt het ook betere ervaring voor de gebruiker.
+Maar wat zijn oplossingen hiervoor? Minder divs, zoals verteld door spreker Ryan Townsend, of minder JavaScript te gebruiken. Townsend gaf aan dat JavaScript zwaar is voor websites en dat er soms onnodig veel JavaScript wordt gebruikt, wat de laadtijd van een website kan verlengen. Er was een website met 50.000 regels code die uiteindelijk rond de 600 werd door de code aan te passen en meer HTML en CSS te gebruiken. Na het testen was de website veel sneller en had deze een betere gebruikerservaring.
 
+Ryan TownSend had wat code dat handig is te gebruiken als je een snelle website wilt het zijn kleine css regels met bijna tot geen Javascript.
 
+Een scroll-gekoppelde animatie voor een webshop, waarbij de afbeelding van links naar rechts beweegt en twee verschillende afbeeldingen toont. Hiervoor is geen JavaScript gebruikt en slechts 10 CSS-regels.
 
+![20231102_153121](https://github.com/OniWithTheHoodie/we-love-web-notes/assets/144009897/c129ff87-153d-448d-a0b1-8d7ed5b9ca8d)
+
+![20231102_153156](https://github.com/OniWithTheHoodie/we-love-web-notes/assets/144009897/b2a072e5-6817-4ad4-8b21-9d4055c7920e)
+
+Als eerstejaars student was het best wel veel nieuwe informatie, maar wel interessant om te weten. In de toekomst kan ik het zelf uitproberen en mijn eigen website testen op laadsnelheid en interactie. Zo kan ik goede, gebruiksvriendelijke websites neerzetten voor toekomstige gebruikers.
