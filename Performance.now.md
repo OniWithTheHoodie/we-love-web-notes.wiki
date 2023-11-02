@@ -27,4 +27,11 @@ Een scroll-gekoppelde animatie voor een webshop, waarbij de afbeelding van links
 
 ![20231102_153156](https://github.com/OniWithTheHoodie/we-love-web-notes/assets/144009897/b2a072e5-6817-4ad4-8b21-9d4055c7920e)
 
+of minder javascript een funcionaliteit met een transitie dat javascript code heeft van maar 5 regels.
+
+![20231102_153435](https://github.com/OniWithTheHoodie/we-love-web-notes/assets/144009897/da3d8001-741a-4856-b427-f695b1b1e675)
+
+
+![20231102_153457](https://github.com/OniWithTheHoodie/we-love-web-notes/assets/144009897/0673ff5e-edb5-4429-9b44-090d7e89f937)
+
 Als eerstejaars student was het best wel veel nieuwe informatie, maar wel interessant om te weten. In de toekomst kan ik het zelf uitproberen en mijn eigen website testen op laadsnelheid en interactie. Zo kan ik goede, gebruiksvriendelijke websites neerzetten voor toekomstige gebruikers.
