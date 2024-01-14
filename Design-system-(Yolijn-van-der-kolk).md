@@ -14,6 +14,10 @@ Ze vertelden dat er soms ook content schrijvers zijn voor buttons, teksten, etc.
 
 En dat het belangrijk is om goede tests te doen op websites wat betreft toegankelijkheid en foutmeldingen.
 
+# Voorspelbare namen
+
+Yolijn vertelde dat je niet voorspelbaar moet zijn met de naamgeving voor classes of ID's. Maar het is handiger om bekende namen te kiezen die al bestaan. Verzonnen namen zijn moeilijk te vinden als je conventies afspreekt en daar aanhoudt, wat het werken veel makkelijker maakt.
+
 ## Design Tokens 
 
 NL Design System wil componenten uit de community herbruikbaar maken voor de hele overheid. Daarom hebben de componenten van het NL Design System van zichzelf geen huisstijl. Iedere organisatie kan zijn eigen huisstijl op de componenten toepassen. Om dat voor elkaar te krijgen maken zij gebruik van 'design tokens'.
@@ -24,3 +28,5 @@ Design tokens zijn ontwerpkeuzes die je vastlegt als data in de vorm van een 'na
 
 
 De NL Design System-architectuur is bedacht om organisaties die op het eerste gezicht weinig raakvlakken hebben, de mogelijkheid te bieden samen te werken aan uitdagingen die veel tijd en expertise vergen, zoals het maken van toegankelijke websites en het laten werken van teams binnen één organisatie met hun framework naar keuze. Daarvoor zorgen zij ervoor dat de componenten herbruikbaar zijn in uiteenlopende technieken, met doorlooptijd voor nieuwe componenten en hergebruik voor andere huisstijlen.
+
+# EUPL
