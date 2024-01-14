@@ -30,3 +30,5 @@ Design tokens zijn ontwerpkeuzes die je vastlegt als data in de vorm van een 'na
 De NL Design System-architectuur is bedacht om organisaties die op het eerste gezicht weinig raakvlakken hebben, de mogelijkheid te bieden samen te werken aan uitdagingen die veel tijd en expertise vergen, zoals het maken van toegankelijke websites en het laten werken van teams binnen één organisatie met hun framework naar keuze. Daarvoor zorgen zij ervoor dat de componenten herbruikbaar zijn in uiteenlopende technieken, met doorlooptijd voor nieuwe componenten en hergebruik voor andere huisstijlen.
 
 # EUPL
+
+Het mooie van de componenten die gemaakt worden door de community binnen het NL Design Team is dat zij ook met developers in het buitenland samenwerken. Daar bespreken zij nieuwe tools of bekijken ze bestaande tools die verbeterd kunnen worden. Dat is mooi, want de componenten hebben ook een openbare licentie genaamd de EUPL, wat staat voor de Europese Unie Public License.
